@@ -1,4 +1,4 @@
-\# Dockerized Flask App on AWS EC2 with S3 Backups
+# Dockerized Flask App on AWS EC2 with S3 Backups
 
 
 
@@ -12,13 +12,13 @@ custom AWS VPC, with data backed up to S3 through an IAM instance role (no acces
 
 
 
-\## Tech stack
+## Tech stack
 
 AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash · Git
 
 
 
-\## What it does
+## What it does
 
 \- Flask app with `/`, `/about`, `/health` and `/data` endpoints
 
@@ -30,7 +30,7 @@ AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash �
 
 
 
-\## Architecture
+## Architecture
 
 \- VPC `10.0.0.0/16` with a public subnet `10.0.1.0/24`
 
@@ -44,7 +44,7 @@ AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash �
 
 
 
-\## Security decisions
+## Security decisions
 
 \- Least-privilege IAM policy (`iam/s3-backup-policy.json`): no delete, no other buckets
 
@@ -58,7 +58,7 @@ AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash �
 
 
 
-\## Setup
+## Setup
 
 1\. Create the VPC, public subnet, Internet Gateway, route table and Security Group.
 
@@ -86,7 +86,7 @@ AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash �
 
 
 
-\## Usage
+## Usage
 
 ```bash
 
@@ -104,7 +104,7 @@ AWS (VPC, EC2, IAM, S3) · Ubuntu · Docker · Python/Flask + Gunicorn · Bash �
 
 
 
-\## Testing and troubleshooting
+## Testing and troubleshooting
 
 See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and fixed
 
@@ -112,7 +112,7 @@ See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and 
 
 
 
-\## Screenshots
+## Screenshots
 
 ### Application running
 ![Homepage](docs/screenshots/app-homepage.png)
@@ -135,7 +135,7 @@ See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and 
 
 
 
-\## Cost notes and cleanup
+## Cost notes and cleanup
 
 Uses free-tier eligible resources, but public IPv4 addresses and storage can incur charges.
 
@@ -145,7 +145,7 @@ then delete the Security Group, Internet Gateway, subnet, route table and VPC.
 
 
 
-\## Lessons learned / future improvements
+## Lessons learned / future improvements
 
 \- Cron-scheduled backups and an S3 lifecycle rule
 
