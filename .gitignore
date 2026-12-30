@@ -1,0 +1,9 @@
+venv/
+data/
+appdata/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.ppk
+*.tar.gz
