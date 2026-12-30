@@ -114,9 +114,21 @@ See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and 
 
 \## Screenshots
 
-TODO: add images from `docs/screenshots/`, for example:
+### Application running
+![Homepage](docs/screenshots/app-homepage.png)
 
-`!\[Running container](docs/screenshots/docker-ps.png)`
+### Docker container and image
+![docker ps](docs/screenshots/docker-ps.png)
+![docker images](docs/screenshots/docker-images.png)
+
+### AWS infrastructure
+![EC2 instance](docs/screenshots/ec2-instance.png)
+![Security group](docs/screenshots/security-group.png)
+![VPC resource map](docs/screenshots/vpc-resource-map.png)
+
+### IAM role and S3 backup
+![IAM role identity](docs/screenshots/iam-role-identity.png)
+![Backup verified](docs/screenshots/backup-verified.png)
 
 
 
