@@ -118,8 +118,8 @@ See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and 
 ![Homepage](docs/screenshots/app-homepage.png)
 
 ### Docker container and image
-![docker ps](docs/screenshots/docker-ps.png)
-![docker images](docs/screenshots/docker-images.png)
+![docker ps](docs/screenshots/docker-ps-image.png)
+![docker images](docs/screenshots/docker-ps-image.png.png)
 
 ### AWS infrastructure
 ![EC2 instance](docs/screenshots/ec2-instance.png)
