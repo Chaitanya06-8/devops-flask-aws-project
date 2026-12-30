@@ -130,6 +130,9 @@ See \[TROUBLESHOOTING.md](TROUBLESHOOTING.md) for the failures I reproduced and 
 ![IAM role identity](docs/screenshots/iam-role-identity.png)
 ![Backup verified](docs/screenshots/backup-verified.png)
 
+### Least privilege check (delete is denied)
+![S3 access denied](docs/screenshots/s3-access-denied.png)
+
 
 
 \## Cost notes and cleanup
