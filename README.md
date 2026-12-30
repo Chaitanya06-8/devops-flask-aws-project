@@ -9,6 +9,7 @@ custom AWS VPC, with data backed up to S3 through an IAM instance role (no acces
 
 ### Architecture
 
+<img width="1890" height="1069" alt="image" src="https://github.com/user-attachments/assets/644fc721-9ef0-495f-b275-295a14cf4b96" />
 
 
 
