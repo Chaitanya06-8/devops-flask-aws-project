@@ -7,7 +7,7 @@ A beginner-to-intermediate DevOps project: a containerized Flask app deployed in
 custom AWS VPC, with data backed up to S3 through an IAM instance role (no access keys).
 
 
-
+### Architecture
 !\[Architecture](docs/architecture.png)
 
 
